@@ -16,7 +16,7 @@ uint8_t APB1_PreScaler[4] = { 2, 4 , 8, 16};
 
 uint32_t RCC_GetPCLK1Value(void)
 {
-	uint32_t pclk1,SystemClk;
+	uint32_t pclk1,SystemClk = 0;
 
 	uint8_t clksrc,temp,ahbp,apb1p;
 
@@ -88,9 +88,12 @@ uint32_t RCC_GetPCLK2Value(void)
 	if(clk_src == 0)
 	{
 		SystemClock = 16000000;
-	}else
+	}else if(clk_src == 1)
 	{
 		SystemClock = 8000000;
+	}else if(clk_src == 2)
+	{
+		SystemClock = RCC_GetPLLOutputClock();
 	}
 	tmp = (RCC->CFGR >> 4 ) & 0xF;
 

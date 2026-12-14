@@ -332,7 +332,7 @@ typedef struct
 #define USART3_PCCK_EN() (RCC->APB1ENR |= (1 << 18))
 #define UART4_PCCK_EN()  (RCC->APB1ENR |= (1 << 19))
 #define UART5_PCCK_EN()  (RCC->APB1ENR |= (1 << 20))
-#define USART6_PCCK_EN() (RCC->APB1ENR |= (1 << 5))
+#define USART6_PCCK_EN() (RCC->APB2ENR |= (1 << 5))
 
 /*
  * Clock Enable Macros for SYSCFG peripheral
