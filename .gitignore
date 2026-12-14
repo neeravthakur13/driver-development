@@ -1,0 +1,13 @@
+# Eclipse / IDE workspace state
+.metadata/
+RemoteSystemsTempFiles/
+# Build output
+*.o
+*.d
+*.elf
+*.map
+*.su
+Debug/
+Objects/
+# Logs
+*.log
