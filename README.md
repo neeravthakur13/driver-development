@@ -73,4 +73,3 @@ Linker scripts for flash and RAM targets are included.
 ## Author
 
 Neerav Thakur, embedded software engineer.
-Based on the Udemy *Mastering Microcontroller* course by FastBit Embedded Brain Academy.
